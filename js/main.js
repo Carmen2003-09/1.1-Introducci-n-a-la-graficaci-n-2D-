@@ -269,17 +269,3 @@ function drawPath2D() {
   }
 }
 drawPath2D();
-
-// === 11. Path2D a partir de un SVG path ===
-function drawPathSVG() {
-  const canvas11 = document.getElementById("canvas11");
-  if (canvas11.getContext) {
-    const ctx11 = canvas11.getContext("2d");
-
-    const p = new Path2D("M10 10 h 80 v 80 h -80 Z");
-    ctx11.strokeStyle = "#C71585"; // rosa oscuro
-    ctx11.lineWidth = 3;
-    ctx11.stroke(p);
-  }
-}
-drawPathSVG();
